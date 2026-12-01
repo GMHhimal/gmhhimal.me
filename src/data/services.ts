@@ -16,6 +16,8 @@ export interface Service {
   tools: string[]
   /** project slugs from projects.ts */
   projects: string[]
+  /** Direct Fiverr gig URL */
+  gigUrl?: string
 }
 
 export const services: Service[] = [
@@ -46,10 +48,11 @@ export const services: Service[] = [
   {
     id: '3d',
     title: '3D Design & Animation',
-    description: 'Product shots, environments and characters modelled, lit and animated in Blender for screens and the web.',
+    description: 'Character modeling, sculpting, texturing and rigging in Blender for games, animation and 3D production.',
     icon: '3d',
     tools: ['Blender'],
     projects: ['3d-works', '3d-2d-designs'],
+    gigUrl: 'https://www.fiverr.com/haritha2021/do-3d-character-modeling-sculpting-texturing-rigging',
   },
   {
     id: 'motion',
@@ -62,10 +65,11 @@ export const services: Service[] = [
   {
     id: 'video',
     title: 'Video Editing / VFX',
-    description: 'Editing, compositing and broadcast graphics for TV and social, from rough cut to final grade.',
+    description: 'Editing, social reels and compositing for Instagram, YouTube Shorts, TikTok and Facebook, from rough cut to final grade.',
     icon: 'video',
     tools: ['Premiere Pro', 'DaVinci Resolve', 'After Effects'],
     projects: ['supreme-tv-vfx'],
+    gigUrl: 'https://www.fiverr.com/haritha2021/edit-your-instagram-youtube-shorts-tiktoks-and-facebook-reels',
   },
   {
     id: 'graphic',
@@ -78,9 +82,10 @@ export const services: Service[] = [
   {
     id: 'game',
     title: 'Game / Interactive Experiences',
-    description: '2D and 3D games and interactive pieces built in Unity and Unreal Engine 5, from prototype to playable build.',
+    description: '2D and 3D games and Unity prototypes, from first concept and mechanics to a playable build.',
     icon: 'game',
     tools: ['Unity', 'Unreal Engine 5', 'C#', 'Blueprints'],
     projects: ['lost-world-studio'],
+    gigUrl: 'https://www.fiverr.com/haritha2021/do-game-development-and-build-prototype-using-unity',
   },
 ]

@@ -25,6 +25,10 @@ export const personal = {
   monogram: 'HH',
   location: 'Malabe, Colombo, Sri Lanka',
   email: 'harithah2018@gmail.com',
+  phoneDisplay: '078 288 1013',
+  phoneInternational: '+94782881013',
+  whatsappUrl: 'https://wa.me/94782881013?text=Hello%20Haritha%2C%20I%27d%20like%20to%20discuss%20a%20project.',
+  fiverrUrl: 'https://www.fiverr.com/haritha2021',
   available: true,
   roles: ['Creative Developer', 'UI/UX Designer', 'Motion Designer', '3D Artist', 'Game Developer'],
   statement:

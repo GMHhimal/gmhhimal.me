@@ -75,6 +75,17 @@ function ServiceCard({ s, index }: { s: Service; index: number }) {
           })}
         </div>
       )}
+      {s.gigUrl && (
+        <a
+          href={s.gigUrl}
+          target="_blank"
+          rel="noopener noreferrer"
+          className="relative mt-4 inline-flex items-center justify-center rounded-full bg-ink px-5 py-3 text-[14px] font-semibold text-white transition-colors hover:bg-green-800"
+          aria-label={`View ${s.title} Fiverr gig`}
+        >
+          View Fiverr Gig <span aria-hidden="true">↗</span>
+        </a>
+      )}
     </div>
   )
 }

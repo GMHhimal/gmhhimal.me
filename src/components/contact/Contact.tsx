@@ -102,6 +102,15 @@ export default function Contact() {
                 <a id="contact-email" href={`mailto:${personal.email}`} className="mt-1 block select-all text-[18px] font-semibold hover:text-green-800">
                   {personal.email}
                 </a>
+                <p className="label mt-5">WhatsApp</p>
+                <a
+                  href={personal.whatsappUrl}
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  className="mt-1 block text-[18px] font-semibold text-green-800 hover:underline"
+                >
+                  {personal.phoneDisplay} ↗
+                </a>
               </div>
               <ul className="flex flex-wrap items-end gap-x-6 gap-y-2">
                 {personal.socials.map((s) => (
