@@ -5,7 +5,7 @@ import { SplitReveal } from '@/components/animations/SplitReveal'
 export function Experience() {
   return (
     <section id="journey" className="relative bg-mist py-24 md:py-32" aria-label="Experience">
-      <div className="gutter mx-auto grid max-w-[1400px] gap-14 lg:grid-cols-[minmax(0,0.8fr)_minmax(0,1.2fr)]">
+      <div className="gutter mx-auto grid max-w-350 gap-14 lg:grid-cols-[minmax(0,0.8fr)_minmax(0,1.2fr)]">
         <div className="lg:sticky lg:top-[calc(var(--nav-h)+40px)] lg:h-fit">
           <p className="label mb-5">Journey</p>
           <SplitReveal

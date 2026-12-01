@@ -62,7 +62,7 @@ export default function SkillsBowl() {
 
   return (
     <section id="skills" ref={section} className="relative" style={{ height: mobile ? '400vh' : '460vh' }} aria-label="Skills">
-      <div ref={stageRef} className="sticky top-0 h-[100svh] w-full overflow-hidden bg-paper">
+      <div ref={stageRef} className="sticky top-0 h-svh w-full overflow-hidden bg-paper">
         <div className="absolute inset-0" aria-hidden="true">
           {texturesReady && (
             <Canvas
@@ -81,7 +81,7 @@ export default function SkillsBowl() {
         {/* soft fade so overlay copy stays readable over the scene on phones */}
         <div className="pointer-events-none absolute inset-x-0 top-0 h-[42%] bg-gradient-to-b from-white via-white/80 to-transparent md:hidden" />
 
-        <div className="pointer-events-none relative z-10 mx-auto flex h-full max-w-[1400px] flex-col justify-between gutter pb-8 pt-[calc(var(--nav-h)+20px)] md:pb-12">
+        <div className="pointer-events-none relative z-10 mx-auto flex h-full max-w-350 flex-col justify-between gutter pb-8 pt-[calc(var(--nav-h)+20px)] md:pb-12">
           {/* headline */}
           <motion.div animate={{ opacity: ui.stage === 'drop' ? 1 : 0, y: ui.stage === 'drop' ? 0 : -30 }} transition={{ duration: 0.6 }}>
             <p className="label mb-4">Skills</p>

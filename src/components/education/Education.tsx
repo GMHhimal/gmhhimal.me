@@ -9,7 +9,7 @@ export function Education() {
   const degree = education[0]
   return (
     <section className="relative bg-paper py-24 md:py-32" aria-label="Education">
-      <div className="gutter mx-auto grid max-w-[1400px] items-center gap-14 lg:grid-cols-2">
+      <div className="gutter mx-auto grid max-w-350 items-center gap-14 lg:grid-cols-2">
         <div className="order-2 min-w-0 lg:order-1" style={{ perspective: 1200 }}>
           <TiltCard
             max={12}

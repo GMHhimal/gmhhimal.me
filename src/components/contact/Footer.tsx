@@ -3,7 +3,7 @@ import { scrollToTarget } from '@/lib/motion'
 
 export function Footer() {
   return (
-    <footer className="gutter mx-auto flex max-w-[1400px] flex-wrap items-end justify-between gap-8 border-t border-line pb-10 pt-10" style={{ paddingBottom: 'max(40px, env(safe-area-inset-bottom, 0px))' }}>
+    <footer className="gutter mx-auto flex max-w-350 flex-wrap items-end justify-between gap-8 border-t border-line pb-10 pt-10" style={{ paddingBottom: 'max(40px, env(safe-area-inset-bottom, 0px))' }}>
       <div>
         <p className="heading text-[20px]">
           {personal.shortName.toUpperCase()} © {new Date().getFullYear()}

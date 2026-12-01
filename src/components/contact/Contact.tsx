@@ -65,8 +65,8 @@ export default function Contact() {
           )}
         </div>
 
-        <div className="gutter relative z-10 mx-auto flex max-w-[1400px] flex-col justify-center py-24 md:min-h-[90svh]">
-          <div className="max-w-[900px]">
+        <div className="gutter relative z-10 mx-auto flex max-w-350 flex-col justify-center py-24 md:min-h-[90svh]">
+          <div className="max-w-225">
             <p className="label mb-6">Contact</p>
             <SplitReveal
               as="h2"
@@ -80,7 +80,7 @@ export default function Contact() {
             </p>
 
             <div className="mt-10 flex flex-wrap items-center gap-4">
-              <div className="relative h-[68px] w-[272px]">
+              <div className="relative h-17 w-68">
                 <StartButton />
               </div>
               <div className="flex items-center gap-3">
@@ -117,7 +117,7 @@ export default function Contact() {
                 {personal.socials.map((s) => (
                   <li key={s.label}>
                     <a href={s.href} target="_blank" rel="noreferrer" className="group inline-flex items-center gap-1.5 text-[16px] font-semibold">
-                      <span className="bg-[linear-gradient(currentColor,currentColor)] bg-[length:0%_1.5px] bg-left-bottom bg-no-repeat pb-0.5 transition-[background-size] duration-500 group-hover:bg-[length:100%_1.5px]">
+                      <span className="bg-[linear-gradient(currentColor,currentColor)] bg-size-[0%_1.5px] bg-bottom-left bg-no-repeat pb-0.5 transition-[background-size] duration-500 group-hover:bg-size-[100%_1.5px]">
                         {s.label}
                       </span>
                       <span className="text-green-800 transition-transform group-hover:-translate-y-0.5 group-hover:translate-x-0.5">↗</span>

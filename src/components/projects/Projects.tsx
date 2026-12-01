@@ -10,7 +10,7 @@ const get = (slug: string) => projectBySlug(slug)!
 export function Projects() {
   return (
     <section id="work" className="relative bg-paper pb-16 pt-16 md:pb-24 md:pt-24" aria-label="Selected work">
-      <div className="gutter mx-auto max-w-[1400px]">
+      <div className="gutter mx-auto max-w-350">
         <div className="flex flex-wrap items-end justify-between gap-6">
           <div>
             <p className="label mb-4">Work</p>

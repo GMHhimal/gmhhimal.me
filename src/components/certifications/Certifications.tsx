@@ -16,13 +16,13 @@ export function Certifications() {
 
   return (
     <section className="relative bg-paper pb-24 md:pb-32" aria-label="Certifications">
-      <div className="gutter mx-auto max-w-[1400px]">
+      <div className="gutter mx-auto max-w-350">
         <div className="flex items-end justify-between gap-6 border-t border-line pt-10">
           <h2 className="heading text-[clamp(28px,3vw,44px)]">Certifications</h2>
           <p className="text-[14px] text-ink-soft">Scroll sideways · click to expand</p>
         </div>
       </div>
-      <ul className="no-scrollbar mt-8 flex snap-x snap-mandatory gap-4 overflow-x-auto px-[var(--gutter)] pb-6 lg:mx-auto lg:max-w-[1400px]" style={{ scrollPaddingInline: 'var(--gutter)' }} data-lenis-prevent-horizontal>
+      <ul className="no-scrollbar mt-8 flex snap-x snap-mandatory gap-4 overflow-x-auto px-[var(--gutter)] pb-6 lg:mx-auto lg:max-w-350" style={{ scrollPaddingInline: 'var(--gutter)' }} data-lenis-prevent-horizontal>
         {certifications.map((c, i) => (
           <li key={c.title} className="w-[78vw] shrink-0 snap-start sm:w-[360px]">
             <motion.button

@@ -48,7 +48,7 @@ export default function App() {
     <CaseStudyProvider>
       <a
         href="#work"
-        className="sr-only focus:not-sr-only focus:fixed focus:left-4 focus:top-4 focus:z-[95] focus:rounded-full focus:bg-ink focus:px-4 focus:py-2 focus:text-white"
+        className="sr-only focus:not-sr-only focus:fixed focus:left-4 focus:top-4 focus:z-95 focus:rounded-full focus:bg-ink focus:px-4 focus:py-2 focus:text-white"
       >
         Skip to work
       </a>
@@ -60,13 +60,13 @@ export default function App() {
         <Projects />
         <Services />
         <About />
-        <Suspense fallback={<div className="h-[100svh]" />}>
+        <Suspense fallback={<div className="h-svh" />}>
           <SkillsBowl />
         </Suspense>
         <Experience />
         <Education />
         <Certifications />
-        <Suspense fallback={<div className="h-[100svh]" />}>
+        <Suspense fallback={<div className="h-svh" />}>
           <Contact />
         </Suspense>
       </main>

@@ -12,7 +12,7 @@ import { personal } from '@/data/personal'
 export function Services() {
   return (
     <section id="services" className="relative bg-mist py-24 md:py-32" aria-label="Services">
-      <div className="gutter mx-auto max-w-[1400px]">
+      <div className="gutter mx-auto max-w-350">
         <div className="flex flex-wrap items-end justify-between gap-6">
           <div>
             <p className="label mb-4">Services</p>

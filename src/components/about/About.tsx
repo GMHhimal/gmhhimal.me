@@ -21,7 +21,7 @@ export function About() {
 
   return (
     <section id="about" ref={root} className="relative bg-paper" aria-label="About">
-      <div className="gutter mx-auto flex max-w-[1400px] items-center py-24 md:py-32">
+      <div className="gutter mx-auto flex max-w-350 items-center py-24 md:py-32">
         <div className="grid w-full grid-cols-1 items-center gap-14 lg:grid-cols-[minmax(0,1.2fr)_minmax(0,1fr)] lg:gap-20">
           <div className="min-w-0">
             <p className="label mb-5">About</p>

@@ -17,7 +17,7 @@ export function Lab() {
 
   return (
     <section id="lab" className="relative bg-paper py-24 md:py-32" aria-label="The Lab">
-      <div className="gutter mx-auto max-w-[1400px]">
+      <div className="gutter mx-auto max-w-350">
         <div className="flex flex-wrap items-end justify-between gap-6">
           <div>
             <p className="label mb-5">Playground</p>
