@@ -3,12 +3,13 @@ import react from '@vitejs/plugin-react'
 import tailwindcss from '@tailwindcss/vite'
 import { viteSingleFile } from 'vite-plugin-singlefile'
 import { fileURLToPath, URL } from 'node:url'
+import { servicePagesPlugin } from './scripts/service-pages.ts'
 
 // `npm run build`        -> normal code-split production build (deploy this)
 // `npm run build:single` -> one self-contained HTML file (used for previews)
 export default defineConfig(({ mode }) => ({
   base: './',
-  plugins: [react(), tailwindcss(), ...(mode === 'single' ? [viteSingleFile()] : [])],
+  plugins: [react(), tailwindcss(), servicePagesPlugin(), ...(mode === 'single' ? [viteSingleFile()] : [])],
   resolve: {
     alias: [
       // the single-file preview embeds a decoder-free copy of the character

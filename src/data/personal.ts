@@ -8,6 +8,7 @@
  */
 import portraitCutout from '@/assets/images/portrait-cutout.png'
 import characterGlb from '@character?url'
+import { contactDetails } from './contact'
 
 /**
  * Switch the 3D scenes from the built-in placeholder to the GLB character.
@@ -24,15 +25,11 @@ export const personal = {
   firstName: 'Haritha',
   monogram: 'HH',
   location: 'Malabe, Colombo, Sri Lanka',
-  email: 'harithah2018@gmail.com',
-  phoneDisplay: '078 288 1013',
-  phoneInternational: '+94782881013',
-  whatsappUrl: 'https://wa.me/94782881013?text=Hello%20Haritha%2C%20I%27d%20like%20to%20discuss%20a%20project.',
-  fiverrUrl: 'https://www.fiverr.com/haritha2021',
+  ...contactDetails,
   available: true,
   roles: ['Creative Developer', 'UI/UX Designer', 'Motion Designer', '3D Artist', 'Game Developer'],
   statement:
-    'I blend design, code, motion and 3D to build websites, apps and games that people remember.',
+    'I am a video editor, Unity game developer and 3D artist based in Sri Lanka, creating social videos, playable prototypes and 3D characters for clients worldwide.',
   heroWords: ['Design', 'Code', 'Motion', '3D', 'Games'],
   portraitCutout,
   avatarModel: (useCharacterModel ? characterGlb : null) as string | null,

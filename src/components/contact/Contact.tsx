@@ -76,7 +76,7 @@ export default function Contact() {
               lineClassName={(i) => (i === 1 ? 'text-green-800' : '')}
             />
             <p className="mt-7 max-w-[42ch] text-[19px] leading-relaxed text-ink-soft">
-              Design, development, motion, 3D or a game. Let's build something people remember.
+              Need video editing, a Unity game prototype or a 3D character? Send your brief on WhatsApp or order a service on Fiverr.
             </p>
 
             <div className="mt-10 flex flex-wrap items-center gap-4">
@@ -109,8 +109,9 @@ export default function Contact() {
                   rel="noopener noreferrer"
                   className="mt-1 block text-[18px] font-semibold text-green-800 hover:underline"
                 >
-                  {personal.phoneDisplay} ↗
+                  Chat on WhatsApp · {personal.phoneDisplay}
                 </a>
+                <a href={personal.fiverrUrl} target="_blank" rel="noopener noreferrer" className="mt-4 inline-flex rounded-full border border-ink/20 bg-white px-5 py-3 text-[16px] font-semibold hover:border-green">View my Fiverr services</a>
               </div>
               <ul className="flex flex-wrap items-end gap-x-6 gap-y-2">
                 {personal.socials.map((s) => (
@@ -140,12 +141,14 @@ function StartButton() {
     <>
       <a
         ref={ref}
-        href={`mailto:${personal.email}?subject=${encodeURIComponent('New project')}`}
+        href={personal.whatsappUrl}
+        target="_blank"
+        rel="noopener noreferrer"
         className="ct-btn absolute inset-0 flex items-center transition-[filter] hover:brightness-105 justify-center gap-3 overflow-hidden rounded-full shadow-[0_24px_50px_-20px_rgba(11,175,87,.7)]"
         style={{ background: 'linear-gradient(120deg, #3fdc86 0%, #19C463 45%, #0BAF57 75%, #08783F 100%)' }}
       >
         <LogoMark size={20} className="relative text-white" />
-        <span className="ct-orb-label relative whitespace-nowrap text-[16px] font-semibold text-white">Start a project ↗</span>
+        <span className="ct-orb-label relative whitespace-nowrap text-[16px] font-semibold text-white">Chat on WhatsApp</span>
       </a>
     </>
   )

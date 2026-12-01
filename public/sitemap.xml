@@ -1,8 +1,15 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <url>
-    <loc>https://gmhhimal.me/</loc>
-    <changefreq>weekly</changefreq>
-    <priority>1.0</priority>
+    <loc>https://www.gmhhimal.me/</loc>
+  </url>
+  <url>
+    <loc>https://www.gmhhimal.me/services/video-editing/</loc>
+  </url>
+  <url>
+    <loc>https://www.gmhhimal.me/services/unity-game-development/</loc>
+  </url>
+  <url>
+    <loc>https://www.gmhhimal.me/services/3d-character-modeling/</loc>
   </url>
 </urlset>

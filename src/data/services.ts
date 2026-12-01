@@ -18,6 +18,8 @@ export interface Service {
   projects: string[]
   /** Direct Fiverr gig URL */
   gigUrl?: string
+  /** A static, indexable page with service details. */
+  pagePath?: string
 }
 
 export const services: Service[] = [
@@ -47,12 +49,13 @@ export const services: Service[] = [
   },
   {
     id: '3d',
-    title: '3D Design & Animation',
+    title: '3D Character Modeling & Animation',
     description: 'Character modeling, sculpting, texturing and rigging in Blender for games, animation and 3D production.',
     icon: '3d',
     tools: ['Blender'],
     projects: ['3d-works', '3d-2d-designs'],
     gigUrl: 'https://www.fiverr.com/haritha2021/do-3d-character-modeling-sculpting-texturing-rigging',
+    pagePath: '/services/3d-character-modeling/',
   },
   {
     id: 'motion',
@@ -64,12 +67,13 @@ export const services: Service[] = [
   },
   {
     id: 'video',
-    title: 'Video Editing / VFX',
+    title: 'Video Editing & VFX',
     description: 'Editing, social reels and compositing for Instagram, YouTube Shorts, TikTok and Facebook, from rough cut to final grade.',
     icon: 'video',
     tools: ['Premiere Pro', 'DaVinci Resolve', 'After Effects'],
     projects: ['supreme-tv-vfx'],
     gigUrl: 'https://www.fiverr.com/haritha2021/edit-your-instagram-youtube-shorts-tiktoks-and-facebook-reels',
+    pagePath: '/services/video-editing/',
   },
   {
     id: 'graphic',
@@ -81,11 +85,12 @@ export const services: Service[] = [
   },
   {
     id: 'game',
-    title: 'Game / Interactive Experiences',
+    title: 'Unity Game Development',
     description: '2D and 3D games and Unity prototypes, from first concept and mechanics to a playable build.',
     icon: 'game',
     tools: ['Unity', 'Unreal Engine 5', 'C#', 'Blueprints'],
     projects: ['lost-world-studio'],
     gigUrl: 'https://www.fiverr.com/haritha2021/do-game-development-and-build-prototype-using-unity',
+    pagePath: '/services/unity-game-development/',
   },
 ]

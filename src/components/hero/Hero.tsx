@@ -30,7 +30,8 @@ export function Hero(_props: { ready?: boolean }) {
             animate={{ opacity: 1, y: 0 }}
             transition={{ duration: 1.15, delay: 0.12, ease: [0.16, 1, 0.3, 1] }}
           >
-            <svg className="reel-word-art" viewBox="0 0 1600 330" role="img" aria-label="PORTFOLIO" preserveAspectRatio="xMidYMid meet">
+            <span className="sr-only">Haritha Himal — Video Editor, Unity Game Developer and 3D Artist in Sri Lanka</span>
+            <svg className="reel-word-art" viewBox="0 0 1600 330" aria-hidden="true" preserveAspectRatio="xMidYMid meet">
               <defs>
                 <linearGradient id="reel-title-gradient" x1="0" y1="0" x2="0" y2="1">
                   <stop offset="0%" stopColor="#d5ff76" />
